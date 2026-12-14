@@ -53,5 +53,3 @@ if __name__ == "__main__":
     except KeyboardInterrupt:
         print("\nStopped cleanly.")
 
-
-##py .\monitor.py
